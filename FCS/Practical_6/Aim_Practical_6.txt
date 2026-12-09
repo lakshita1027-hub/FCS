@@ -1,0 +1,22 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 6
+
+TITLE:
+Linux Memory Management Commands and Memory Allocation System Calls
+
+AIM:
+To study Linux memory management commands and dynamic memory allocation using malloc() and sbrk().
+
+DETAILS:
+- Commands: free (-h, -m, -g), vmstat (-s, 2 5, -d), ps -o pid,comm,%mem,rss,vsz
+- malloc() allocates memory dynamically, free() releases it.
+- sbrk() changes the program break (legacy interface).
+Compile: gcc Practical_6.c -o memory    Run: ./memory
+
+FILES IN THIS FOLDER:
+Practical_6.c, Practical_6_commands.sh
+
+RESULT:
+Memory management commands and dynamic allocation were studied and executed.

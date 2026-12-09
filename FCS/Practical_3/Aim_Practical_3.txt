@@ -1,0 +1,20 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 3
+
+TITLE:
+Execution of Directory-Oriented Commands in Linux
+
+AIM:
+To create, navigate, display and remove directories using Linux directory commands.
+
+DETAILS:
+- cd (-L, -P, -, ~, ..), pwd (-L, -P), mkdir (-p, -v, -m), rmdir (-p, -v)
+- rmdir only removes EMPTY directories.
+
+FILES IN THIS FOLDER:
+Practical_3.sh
+
+RESULT:
+Directory-oriented commands were successfully studied and executed.

@@ -1,0 +1,19 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 7
+
+TITLE:
+Understanding Version Control and Performing Basic Git Operations
+
+AIM:
+To understand version control and perform basic Git operations.
+
+DETAILS:
+- git config, git init, git status, git add, git commit, git log, git log --oneline, git show.
+
+FILES IN THIS FOLDER:
+Practical_7.sh
+
+RESULT:
+A Git repository was created and init, staging, commit and history operations were performed.

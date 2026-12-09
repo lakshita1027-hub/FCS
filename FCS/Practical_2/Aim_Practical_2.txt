@@ -1,0 +1,22 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 2
+
+TITLE:
+Basic Commands of Linux OS
+
+AIM:
+To study and execute basic Linux commands for navigation, file manipulation, viewing files and locating commands.
+
+DETAILS:
+- Navigation: ls, cd
+- File manipulation: cp, mv, rm
+- Viewing: cat, less
+- Locating/describing: whereis, whatis
+
+FILES IN THIS FOLDER:
+Practical_2.sh
+
+RESULT:
+Basic Linux commands were successfully studied and executed.

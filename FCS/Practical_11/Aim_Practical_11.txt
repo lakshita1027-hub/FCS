@@ -1,0 +1,21 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 11
+
+TITLE:
+Creating and Configuring a Cloud-Based Virtual Machine and Performing Basic Linux Operations
+
+AIM:
+To create a Linux virtual machine on Amazon EC2, connect to it and perform basic Linux operations.
+
+DETAILS:
+- Instance name FCS-Linux-VM, Amazon Linux, Free Tier instance type, key pair, SSH allowed from own IP.
+- Connected using EC2 Instance Connect (browser terminal).
+- Stop or terminate the instance afterwards to avoid charges.
+
+FILES IN THIS FOLDER:
+Practical_11.sh
+
+RESULT:
+A cloud VM was created and basic Linux operations were performed.

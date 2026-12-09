@@ -1,0 +1,22 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 5
+
+TITLE:
+Process Creation and Management Using fork(), exec() and wait() System Calls
+
+AIM:
+To create and manage processes in Linux using the fork(), exec() and wait() system calls.
+
+DETAILS:
+- fork() creates a child process (returns 0 to child, child PID to parent, -1 on failure).
+- execlp() replaces the child's image with 'ls -l'.
+- wait() makes the parent wait for the child to finish.
+Compile: gcc Practical_5.c -o process    Run: ./process
+
+FILES IN THIS FOLDER:
+Practical_5.c
+
+RESULT:
+Process creation, execution, synchronisation and termination were studied using system calls.

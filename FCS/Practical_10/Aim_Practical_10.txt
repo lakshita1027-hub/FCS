@@ -1,0 +1,21 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 10
+
+TITLE:
+Understanding Cloud Computing, Service Models and Deployment Models
+
+AIM:
+To understand cloud computing, its service models (IaaS, PaaS, SaaS) and deployment models (public, private, hybrid, community).
+
+DETAILS:
+- SaaS activity: Google Drive
+- PaaS activity: Google Colab (Practical_10.py)
+- IaaS activity: exploring AWS EC2 (no instance launched)
+
+FILES IN THIS FOLDER:
+Practical_10.py (Colab program)
+
+RESULT:
+Cloud concepts and service/deployment models were studied through practical activities.

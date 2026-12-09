@@ -1,0 +1,19 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 8
+
+TITLE:
+Basic Linux Command-Line Operations
+
+AIM:
+To perform basic Linux command-line operations: navigation, file management, viewing files and getting help.
+
+DETAILS:
+- pwd, ls, cd, touch, cp, mv, rm, mkdir, rmdir, cat, head, tail, less, man, --help, whatis, help.
+
+FILES IN THIS FOLDER:
+Practical_8.sh
+
+RESULT:
+Basic command-line operations were successfully executed.

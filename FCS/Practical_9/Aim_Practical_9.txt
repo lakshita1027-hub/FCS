@@ -1,0 +1,21 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 9
+
+TITLE:
+Creating and Managing a GitHub Repository and Synchronizing Local and Remote Repositories
+
+AIM:
+To create a GitHub repository, connect it to a local repository and synchronise using Git commands.
+
+DETAILS:
+- git branch -M main, git remote add origin <URL>, git remote -v, git push -u origin main, git fetch, git pull, git status.
+- Replace YOUR_REPOSITORY_URL in the script with your own GitHub URL.
+- Do NOT commit passwords/tokens.
+
+FILES IN THIS FOLDER:
+Practical_9.sh
+
+RESULT:
+Local and remote repositories were successfully synchronised.

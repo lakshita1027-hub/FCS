@@ -1,0 +1,19 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 13
+
+TITLE:
+Analyzing System Performance Using top, htop, vmstat, iostat and free
+
+AIM:
+To analyse CPU utilisation, memory usage, disk activity and running processes using Linux monitoring commands.
+
+DETAILS:
+- top, htop (process/CPU monitoring), free (memory), vmstat (system activity), iostat (disk I/O; needs: sudo apt install sysstat).
+
+FILES IN THIS FOLDER:
+Practical_13.sh
+
+RESULT:
+System performance was analysed using top, htop, vmstat, iostat and free.

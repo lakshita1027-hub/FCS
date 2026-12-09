@@ -1,0 +1,20 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 12
+
+TITLE:
+Understanding Virtualization by Creating and Using a Virtual Machine
+
+AIM:
+To understand virtualization by creating a VM in Oracle VirtualBox and installing Ubuntu as guest OS.
+
+DETAILS:
+- Terms: Host OS, Guest OS, Hypervisor, Virtual Disk.
+- VM name: Ubuntu_VM (Ubuntu ISO, RAM/CPU allocation, virtual hard disk).
+
+FILES IN THIS FOLDER:
+Practical_12.sh
+
+RESULT:
+A VM was created with VirtualBox and basic Linux operations were performed inside it.

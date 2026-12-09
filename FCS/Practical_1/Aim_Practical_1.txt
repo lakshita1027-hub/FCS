@@ -1,0 +1,23 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 1
+
+TITLE:
+Installation, Configuration & Customisation of Linux, Introduction to GCC, Time Stamping and Automating Execution Using Makefile
+
+AIM:
+To install and configure Ubuntu Linux (via WSL), compile and run a C program with GCC, study file timestamps, and automate compilation using a Makefile.
+
+DETAILS:
+- Ubuntu installed using: wsl --install -d Ubuntu; packages updated with apt; build-essential installed (GCC, G++, Make).
+- Customisation example: alias ll='ls -la'.
+- GCC: gcc Practical_1.c -o hello ; ./hello  (prints 'Hello Everyone!').
+- Timestamps: atime, mtime, ctime; viewed with stat and changed with touch -a -t / touch -m -t.
+- Makefile targets: all, main, run, clean (commands inside a Makefile must start with a Tab).
+
+FILES IN THIS FOLDER:
+Practical_1.c (Hello program), main.c + Makefile (Makefile demo), Practical_1_commands.sh (all commands)
+
+RESULT:
+Linux was installed and configured, a C program was compiled and executed with GCC, timestamps were studied and execution was automated using a Makefile.

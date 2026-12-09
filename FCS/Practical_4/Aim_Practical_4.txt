@@ -1,0 +1,22 @@
+Course   : Fundamentals of Computer Science (26CSE0107)
+Name     : Lakshita Khanna
+Roll No  : 2610991027   (Group G10)
+Practical: 4
+
+TITLE:
+Execution of Basic and User Status Commands in Linux
+
+AIM:
+To execute basic, user-status and system-status commands in Linux.
+
+DETAILS:
+- Basic: su, sudo, man, help, history
+- User status: who, whoami, id
+- System status: uname, uptime, free, tty, cal, date, hostname
+- Other: reboot (use PowerShell in WSL), clear
+
+FILES IN THIS FOLDER:
+Practical_4.sh
+
+RESULT:
+Basic, user status and system status commands were successfully executed.
